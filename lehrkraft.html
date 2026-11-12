@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handreichung für Lehrkräfte – Chemie-Exitgame „Das versiegelte Labor“</title>
+<style>
+:root{--ink:#16201c;--muted:#5b6b65;--line:#d7e0dc;--acid:#5b8a12;--warn:#b86e00;--bg:#fbfcfa}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:32px 22px 60px}
+h1{font-size:2.1rem;margin:0 0 6px}
+h2{margin-top:44px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+h3{margin:26px 0 6px}
+.lead{color:var(--muted);font-size:1.08rem}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef3f0}
+code,.mono{font-family:ui-monospace,Consolas,monospace;background:#eef3f0;padding:1px 5px;border-radius:4px}
+.note{border-left:4px solid var(--acid);background:#f1f7e8;padding:10px 14px;margin:14px 0}
+.safety{border-left:4px solid var(--warn);background:#fff5e3;padding:10px 14px;margin:14px 0}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.top a,.top button{font:inherit;padding:8px 14px;border-radius:9px;border:1px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer}
+.cards{display:grid;gap:18px}
+.scard{border:2px dashed var(--ink);border-radius:12px;padding:22px;background:#fff;break-inside:avoid;page-break-inside:avoid}
+.scard h3{margin-top:0;font-size:1.5rem}
+.scard .badge{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.big{font-size:2.4rem;font-weight:800;font-family:ui-monospace,Consolas,monospace;letter-spacing:.1em}
+@media print{
+  body{background:#fff}.top,.noprint{display:none}
+  h2{page-break-before:always}h2.first{page-break-before:avoid}
+  .scard{page-break-after:always;min-height:85vh}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Das versiegelte Labor</h1>
+<p class="lead">Handreichung für Lehrkräfte zum Chemie-Exitgame · Sekundarstufe I (Klasse 8–10) · ca. 45 Minuten · Teams mit 3–5 Schülerinnen und Schülern</p>
+<div class="top"><a href="index.html">→ Zum Spiel</a><button onclick="window.print()">Handreichung drucken</button></div>
+
+<h2 class="first">1 · Überblick</h2>
+<p>Die Lernenden müssen sechs Stationen lösen, um den Code eines Tresors herauszufinden. Drei Stationen sind <b>digitale Rätsel</b> am Tablet oder Laptop, drei sind <b>echte Experimente</b>. Jede gelöste Station schaltet eine Wissensfrage frei, deren Antwort eine Ziffer des Tresorcodes ist. Die Stationen können in beliebiger Reihenfolge bearbeitet werden. So lassen sich Teams gut auf die Experimentiertische verteilen.</p>
+<table>
+<tr><th>Nr.</th><th>Station</th><th>Art</th><th>Inhalt</th><th>Ziffer</th></tr>
+<tr><td>1</td><td>Das Element-Schloss</td><td>digital</td><td>Periodensystem, Elementsymbole</td><td>8</td></tr>
+<tr><td>2</td><td>Die Rotkohl-Reihe</td><td>Experiment</td><td>Säuren &amp; Basen, Indikator, pH-Wert</td><td>7</td></tr>
+<tr><td>3</td><td>Die Waage der Atome</td><td>digital</td><td>Reaktionsgleichungen ausgleichen</td><td>3</td></tr>
+<tr><td>4</td><td>Die Geheimschrift</td><td>Experiment</td><td>Indikator, Nachweis von Basen</td><td>4</td></tr>
+<tr><td>5</td><td>Das Etiketten-Chaos</td><td>digital</td><td>Stoffnamen und Summenformeln</td><td>2</td></tr>
+<tr><td>6</td><td>Der Strom-Detektor</td><td>Experiment</td><td>Elektrische Leitfähigkeit, Ionen</td><td>6</td></tr>
+</table>
+<p><b>Tresorcode:</b> <span class="mono">8 7 3 4 2 6</span></p>
+
+<h3>Spielmechanik</h3>
+<ul>
+<li>Ein Countdown läuft (Standard 45 Minuten). Bei Ablauf geht das Spiel weiter, der Timer wird rot und zählt ins Minus.</li>
+<li>An jeder Station gibt es zwei gestufte Hinweise. Jeder Hinweis kostet 2 Minuten.</li>
+<li>Der Spielstand wird im Browser gespeichert. Ein versehentliches Neuladen der Seite schadet nicht.</li>
+<li>Am Ende zeigt das Spiel Zeit, Anzahl der Hinweise und Versuche am Tresor. Das eignet sich für eine kleine Siegerehrung.</li>
+</ul>
+
+<h3>Bereich für Lehrkräfte im Spiel</h3>
+<p>Unten auf der Spielseite gibt es den Link „Bereich für Lehrkräfte“. Die <b>PIN lautet <span class="mono">kolbe</span></b>. Dort können Sie:</p>
+<ul>
+<li>die Spielzeit ändern,</li>
+<li>die Lösungen der drei Experimente an Ihren Aufbau anpassen (z. B. andere Becher-Nummern oder ein anderes Geheimwort),</li>
+<li>einem Team 5 Minuten gutschreiben,</li>
+<li>das Spiel zurücksetzen.</li>
+</ul>
+<div class="note">Die Einstellungen werden pro Gerät gespeichert. Wenn Sie vom Standardaufbau abweichen, stellen Sie sie auf jedem Team-Gerät ein. Am einfachsten: Behalten Sie die Standardlösungen dieser Handreichung bei.</div>
+
+<h2>2 · Material und Vorbereitung</h2>
+<h3>Allgemein</h3>
+<ul>
+<li>1 Tablet oder Laptop pro Team mit der Spielseite</li>
+<li>Schutzbrillen für alle, Papiertücher, Abfallbecher</li>
+<li>Periodensystem (für Station 1)</li>
+<li>Rotkohlsaft für Stationen 2 und 4 (ca. 300 mL für eine Klasse)</li>
+</ul>
+<div class="note"><b>Rotkohlsaft herstellen:</b> Ein Viertel Rotkohl klein schneiden, mit ca. 500 mL heißem Wasser übergießen, 10–15 Minuten ziehen lassen, dann abseihen. Der Saft ist kühl gelagert 2–3 Tage haltbar. Er sollte violett sein.</div>
+
+<h3>Station 2 – Die Rotkohl-Reihe</h3>
+<p>Pro Team-Durchgang vier Becher (je ca. 20 mL), mit Edding nummeriert:</p>
+<table>
+<tr><th>Becher-Nr.</th><th>Inhalt</th><th>Farbe mit Rotkohlsaft</th><th>ca. pH</th></tr>
+<tr><td><b>4</b></td><td>Haushaltsessig, 1:1 mit Wasser verdünnt</td><td>rot / pink</td><td>3</td></tr>
+<tr><td><b>9</b></td><td>destilliertes Wasser</td><td>violett</td><td>7</td></tr>
+<tr><td><b>2</b></td><td>Natronlösung (1 TL Natron auf 100 mL Wasser)</td><td>blau bis blaugrün</td><td>8–9</td></tr>
+<tr><td><b>6</b></td><td>Waschsoda-Lösung (1 TL Natriumcarbonat auf 100 mL Wasser)</td><td>grün bis gelbgrün</td><td>11</td></tr>
+</table>
+<p><b>Lösung:</b> <span class="mono">4926</span> (sauer → basisch). Stellen Sie die Becher bunt gemischt auf, z. B. in der Reihenfolge 2 – 6 – 4 – 9.</p>
+<div class="note">Tipp: Setzen Sie mehrere Becher-Sätze an oder füllen Sie zwischen den Teams neu auf. Ein Probelauf vorab lohnt sich, denn hartes Leitungswasser färbt Rotkohlsaft bereits bläulich. Deshalb wird destilliertes Wasser empfohlen.</div>
+
+<h3>Station 4 – Die Geheimschrift</h3>
+<ul>
+<li>Pro Team ein Blatt weißes Papier (Kopierpapier oder Filterpapier).</li>
+<li>Gesättigte Natronlösung herstellen (ca. 1 EL Natron in 50 mL warmem Wasser).</li>
+<li>Mit Wattestäbchen oder Pinsel in großen, dicken Druckbuchstaben <b>LAUGE</b> schreiben. Mehrmals nachziehen.</li>
+<li>Vollständig trocknen lassen (Föhn oder über Nacht). Mit Bleistift „Mit Kohl zum Ziel.“ auf das Blatt schreiben.</li>
+<li>In einen Umschlag mit der Aufschrift „Geheimschrift“ legen. Daneben: Schale mit Rotkohlsaft, Pinsel oder Watte, Unterlage.</li>
+</ul>
+<p><b>Lösung:</b> <span class="mono">LAUGE</span>. Die Schrift erscheint blau-grün auf violettem Grund.</p>
+<p><b>Erklärung:</b> Natron (Natriumhydrogencarbonat) reagiert in Wasser schwach basisch. Rotkohlsaft enthält Anthocyane, die je nach pH-Wert ihre Farbe ändern. Wo Natron ist, färbt sich der Saft blau-grün.</p>
+
+<h3>Station 6 – Der Strom-Detektor</h3>
+<table>
+<tr><th>Becher</th><th>Inhalt</th><th>leitet?</th></tr>
+<tr><td><b>A</b></td><td>Kochsalzlösung (1 TL auf 100 mL)</td><td>ja</td></tr>
+<tr><td><b>B</b></td><td>Zuckerlösung (1 TL auf 100 mL dest. Wasser)</td><td>nein</td></tr>
+<tr><td><b>C</b></td><td>destilliertes Wasser</td><td>nein</td></tr>
+<tr><td><b>D</b></td><td>Haushaltsessig, unverdünnt</td><td>ja (schwächer)</td></tr>
+</table>
+<p><b>Lösung:</b> Becher <span class="mono">A</span> und <span class="mono">D</span>.</p>
+<p>Leitfähigkeitsprüfer: Schulnetzgerät oder 4,5-V-Flachbatterie, LED mit Vorwiderstand oder Multimeter, zwei Elektroden (Graphit oder Edelstahl).</p>
+<div class="note">Mit einer Glühlampe leuchtet Essig oft kaum. Verwenden Sie besser eine LED oder ein Messgerät. Wenn Sie Essig durch eine andere Lösung ersetzen, passen Sie die Lösung im Bereich für Lehrkräfte an.</div>
+
+<h2>3 · Sicherheit</h2>
+<div class="safety">
+<ul style="margin:0">
+<li>Schutzbrillenpflicht an allen Experimentierstationen.</li>
+<li>Natriumcarbonat (Waschsoda) verursacht schwere Augenreizung (H319). Lösung nur verdünnt bereitstellen, Vorratsdose nicht an der Station lassen.</li>
+<li>Nur Kleinspannung (≤ 6 V) für den Leitfähigkeitsprüfer verwenden.</li>
+<li>Nichts probieren, auch wenn es sich um Haushaltsstoffe handelt.</li>
+<li>Alle verwendeten Lösungen können stark verdünnt über das Abwasser entsorgt werden.</li>
+<li>Beachten Sie die Gefährdungsbeurteilung Ihrer Schule (z. B. nach DGUV / D-GISS) und die RiSU.</li>
+</ul>
+</div>
+
+<h2>4 · Lösungen der digitalen Stationen</h2>
+<h3>Station 1 – Das Element-Schloss</h3>
+<p>Ge (Germanium) · N (Stickstoff) · I (Iod) · U (Uran) · S (Schwefel) → Lösungswort <span class="mono">GENIUS</span></p>
+<h3>Station 3 – Die Waage der Atome</h3>
+<ul>
+<li>2 H₂ + O₂ → 2 H₂O</li>
+<li>CH₄ + 2 O₂ → CO₂ + 2 H₂O</li>
+<li>2 Na + Cl₂ → 2 NaCl</li>
+<li>4 Fe + 3 O₂ → 2 Fe₂O₃</li>
+</ul>
+<p>Das Spiel zeigt unter jeder Gleichung live die Atombilanz an. Vielfache wie 4 H₂ + 2 O₂ → 4 H₂O werden als „ausgeglichen, aber nicht minimal“ zurückgemeldet.</p>
+<h3>Station 5 – Das Etiketten-Chaos</h3>
+<p>Kochsalz – NaCl · Wasser – H₂O · Kohlenstoffdioxid – CO₂ · Natron – NaHCO₃ · Essigsäure – CH₃COOH · Methan – CH₄<br>
+Ablenker: NH₃, CO, C₆H₁₂O₆, H₂O₂</p>
+
+<h3>Tresor-Fragen</h3>
+<table>
+<tr><th>Ziffer</th><th>Frage</th><th>Antwort</th></tr>
+<tr><td>1</td><td>Ordnungszahl von Sauerstoff</td><td>8</td></tr>
+<tr><td>2</td><td>pH-Wert von reinem Wasser (25 °C)</td><td>7</td></tr>
+<tr><td>3</td><td>Anzahl der Atome in einem Wassermolekül</td><td>3</td></tr>
+<tr><td>4</td><td>Valenzelektronen eines Kohlenstoff-Atoms</td><td>4</td></tr>
+<tr><td>5</td><td>Protonen in einem Helium-Atom</td><td>2</td></tr>
+<tr><td>6</td><td>Kohlenstoff-Atome in einem Glucose-Molekül</td><td>6</td></tr>
+</table>
+
+<h2>5 · Ablauf im Unterricht</h2>
+<ol>
+<li><b>Vor der Stunde (ca. 30 Min.):</b> Rotkohlsaft herstellen, Stationen aufbauen, Geheimschrift-Blätter vorbereiten, Spielseite auf allen Geräten öffnen.</li>
+<li><b>Einstieg (5 Min.):</b> Story vorlesen, Teams bilden, Sicherheitsregeln besprechen.</li>
+<li><b>Spielphase (45 Min.):</b> Teams arbeiten selbstständig. Damit sich die Teams an den Experimenten nicht stauen, kann jedes Team mit einer anderen Station starten.</li>
+<li><b>Sicherung (10–15 Min.):</b> Beobachtungen besprechen: Warum ändert Rotkohlsaft seine Farbe? Warum leitet Salzwasser, Zuckerwasser aber nicht?</li>
+</ol>
+
+<h2 class="noprint-break">6 · Stationskarten zum Ausdrucken</h2>
+<p class="noprint">Jede Karte wird beim Drucken auf eine eigene Seite gesetzt. Legen Sie sie an die Experimentierstationen.</p>
+<div class="cards">
+  <div class="scard"><span class="badge">Experiment · Station 2</span><h3>Die Rotkohl-Reihe</h3>
+    <p><b>Schutzbrille auf!</b></p>
+    <p>Gebt in jeden der vier Becher etwa 10 Tropfen Rotkohlsaft. Vergleicht die Farben. Ordnet die Becher von sauer nach basisch.</p>
+    <p>Die genaue Anleitung und die Farbskala findet ihr auf eurem Gerät unter <b>Station 2</b>.</p>
+    <p>Bitte nach dem Versuch: Becher für das nächste Team auffüllen lassen bzw. der Lehrkraft Bescheid geben.</p></div>
+  <div class="scard"><span class="badge">Experiment · Station 4</span><h3>Die Geheimschrift</h3>
+    <p><b>Schutzbrille auf! Unterlage benutzen.</b></p>
+    <p>Nehmt euch <b>ein</b> Blatt aus dem Umschlag. Findet heraus, wie ihr die unsichtbare Botschaft sichtbar macht.</p>
+    <p>Die genaue Anleitung findet ihr auf eurem Gerät unter <b>Station 4</b>.</p></div>
+  <div class="scard"><span class="badge">Experiment · Station 6</span><h3>Der Strom-Detektor</h3>
+    <p><b>Schutzbrille auf! Nur das bereitgestellte Gerät verwenden.</b></p>
+    <p>Prüft, welche der Lösungen in den Bechern A, B, C und D den elektrischen Strom leiten. Spült die Elektroden zwischen den Messungen mit destilliertem Wasser ab.</p>
+    <p>Die genaue Anleitung findet ihr auf eurem Gerät unter <b>Station 6</b>.</p></div>
+</div>
+</div>
+</body>
+</html>
