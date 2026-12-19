@@ -24,7 +24,8 @@ Prof. Dr. Kolbe ist verschwunden. Ihr Labor ist mit einem Zeitschloss versiegelt
 - Stationen in beliebiger Reihenfolge, damit sich die Teams an den Experimenten verteilen
 - Spielstand bleibt beim Neuladen erhalten
 - Bereich für Lehrkräfte (PIN in der Handreichung): Spielzeit, eigene Experiment-Lösungen, Zeitbonus, Zurücksetzen
-- Läuft vollständig im Browser, ohne Anmeldung und ohne externe Dienste. Funktioniert auch offline, wenn man `index.html` lokal öffnet.
+- Läuft vollständig im Browser, ohne Anmeldung. Funktioniert auch offline, wenn man `index.html` lokal öffnet.
+- Online wird jeder Aufruf anonym gezählt (GoatCounter, ohne Cookies und ohne personenbezogene Daten). Beim lokalen Öffnen oder ohne Internet wird nichts gezählt.
 
 ## Benutzung
 1. Handreichung lesen und Experimente vorbereiten (ca. 30 Minuten, nur Haushalts- und Schulchemikalien).
